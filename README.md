@@ -35,3 +35,6 @@ Najbližšie kroky
 -	testovať aplikáciu
 -	navrhnúť 2-3 vyučovacie hodiny
 -	overiť v praxi na škole
+
+
+Videoukážka: https://zelenakova.github.io/diplomovka/ukazka_aplikacie.mp4
