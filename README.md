@@ -1,4 +1,4 @@
-Téma: Agentovo orientované masívne paralelné prostredie pre modelovanie na SŠ
+Téma: Agentovo orientované prostredie pre modelovanie na SŠ
 
 Meno: Ivana Zeleňáková
 
@@ -12,29 +12,33 @@ Cieľ: Cieľom práce bude charakterizovať agentovo orientované modelovanie vo
 Plán práce
 
 Hotové
--	vytvoriť vývojové prostredie vo Vite + TypeScript
--	implementovať vykresľovanie simulácie pomocou PixiJS
--	presunúť výpočty simulácie do Web Workera
--	zabezpečiť komunikáciu medzi workerom a vykresľovaním
--	implementovať ECS architektúru pomocou bitECS
--	implementovať zdieľanú pamäť pomocou SharedArrayBuffer
+•	Vytvoriť webové prostredie na agentové modelovanie a nasadiť ho na Vercel
+•	Navrhnúť vlastný jazyk na zápis pravidiel agentov a prostredia
+•	Implementovať lexer, parser a interpreter navrhnutého jazyka
+•	Integrovať editor kódu CodeMirror a vizualizáciu simulácie pomocou PixiJS
+•	Pripraviť štyri ukážkové modely: Ants, Forest Fire, Slime a Game of Life
+•	Uskutočniť tri kolá testovania a priebežne upravovať prototyp podľa zistení
 
 Najbližšie kroky
--	navrhnúť jazyk pre definovanie správania agentov
--	implementovať editor pravidiel agentov
--	implementovať parser navrhnutého jazyka
+•	Vyhodnotiť pozorovania a spätnú väzbu z posledného testovania
+•	Zdokumentovať konkrétne zmeny prostredia, jazyka a editora, ktoré vyplynuli z testovania
 
 Ďalší plán
--	navrhnúť používateľské rozhranie
--	implementovať používateľské rozhranie pomocou Tweakpane
--	písanie diplomovej práce
--	vytvoriť viacero ukážkových ABM modelov
--	implementovať podporu viacerých workerov
--	implementovať synchronizáciu pomocou Atomics API
--	implementovať ukladanie a načítanie projektov
--	testovať aplikáciu
--	navrhnúť 2-3 vyučovacie hodiny
+•	Dopísať kapitoly diplomovej práce – Návrh softvérového diela, Implementácia, Výskum
+•	Pokračovať v testovaní a vylepšovaní aplikácie 
+
 -	overiť v praxi na škole
 
 
 Videoukážka: https://zelenakova.github.io/diplomovka/ukazka_aplikacie.mp4
+Zdrojové kódy: https://github.com/zelenakova/agent-simulation
+Aplikácia: https://agent-simulation-mauve.vercel.app/
+
+Použité knižnice a technológie
+
+- https://pixijs.com/ - vykresľovanie simulácie
+- https://codemirror.net/ - editor zdrojového kódu modelov
+- https://www.typescriptlang.org/ - jazyk, v ktorom je aplikácia implementovaná
+- https://vite.dev/ - nástroj na lokálny vývoj a zostavenie aplikácie
+
+Aplikácia je nasadená na platforme Vercel - https://vercel.com/.
