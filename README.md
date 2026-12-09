@@ -10,6 +10,16 @@ Cieľ: Cieľom práce bude charakterizovať agentovo orientované modelovanie vo
 
 <br>
 
+Videoukážka: https://zelenakova.github.io/diplomovka/ukazka_aplikacie.mp4
+
+Zdrojové kódy: https://github.com/zelenakova/agent-simulation
+
+Aplikácia: https://agent-simulation-mauve.vercel.app/
+
+Prezentácia: https://canva.link/uyi3xg97vopst1c
+
+<br>
+
 Plán práce
 
 Hotové
@@ -41,16 +51,6 @@ Najbližšie kroky
 •	Dopísať kapitoly diplomovej práce – Návrh softvérového diela, Implementácia, Výskum
 
 •	Pokračovať v testovaní a vylepšovaní aplikácie 
-
-<br>
-
-Videoukážka: https://zelenakova.github.io/diplomovka/ukazka_aplikacie.mp4
-
-Zdrojové kódy: https://github.com/zelenakova/agent-simulation
-
-Aplikácia: https://agent-simulation-mauve.vercel.app/
-
-Prezentácia: https://canva.link/uyi3xg97vopst1c
 
 <br>
 
