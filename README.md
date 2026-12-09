@@ -8,6 +8,7 @@ Anotácia: Modelovanie prírodných a spoločenských javov hrá od 80-tych rok
 
 Cieľ: Cieľom práce bude charakterizovať agentovo orientované modelovanie vo vzdelávacom kontexte, preskúmať niektoré jestvujúce prostredia a podobné prostredie s podporou masívnych paralelných procesov aj experimentálne implementovať. Ďalej navrhnúť z dôvodov overenia tohto prostredia vzdelávací obsah na 2 alebo 3 vyučovacie hodiny na SŠ a realizovať ich v reálnej školskej situácii. Zhodnotiť priebeh hodín, prácu žiakov, správanie svojho softvérového prostredia a vhodnosť pripraveného obsahu. Analyzovať, ako prípadne ďalej prostredie upraviť alebo rozšíriť.
 
+<br>
 
 Plán práce
 
@@ -25,12 +26,15 @@ Hotové
 
 •	Uskutočniť tri kolá testovania a priebežne upravovať prototyp podľa zistení
 
+<br>
+
 Najbližšie kroky
 
 •	Vyhodnotiť pozorovania a spätnú väzbu z posledného testovania
 
 •	Zdokumentovať konkrétne zmeny prostredia, jazyka a editora, ktoré vyplynuli z testovania
 
+<br>
 
 Ďalší plán
 
@@ -38,6 +42,7 @@ Najbližšie kroky
 
 •	Pokračovať v testovaní a vylepšovaní aplikácie 
 
+<br>
 
 Videoukážka: https://zelenakova.github.io/diplomovka/ukazka_aplikacie.mp4
 
@@ -47,6 +52,7 @@ Aplikácia: https://agent-simulation-mauve.vercel.app/
 
 Prezentácia: https://canva.link/uyi3xg97vopst1c
 
+<br>
 
 Použité knižnice a technológie
 
