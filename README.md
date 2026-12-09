@@ -12,27 +12,41 @@ Cieľ: Cieľom práce bude charakterizovať agentovo orientované modelovanie vo
 Plán práce
 
 Hotové
+
 •	Vytvoriť webové prostredie na agentové modelovanie a nasadiť ho na Vercel
+
 •	Navrhnúť vlastný jazyk na zápis pravidiel agentov a prostredia
+
 •	Implementovať lexer, parser a interpreter navrhnutého jazyka
+
 •	Integrovať editor kódu CodeMirror a vizualizáciu simulácie pomocou PixiJS
+
 •	Pripraviť štyri ukážkové modely: Ants, Forest Fire, Slime a Game of Life
+
 •	Uskutočniť tri kolá testovania a priebežne upravovať prototyp podľa zistení
 
 Najbližšie kroky
+
 •	Vyhodnotiť pozorovania a spätnú väzbu z posledného testovania
+
 •	Zdokumentovať konkrétne zmeny prostredia, jazyka a editora, ktoré vyplynuli z testovania
 
-Ďalší plán
-•	Dopísať kapitoly diplomovej práce – Návrh softvérového diela, Implementácia, Výskum
-•	Pokračovať v testovaní a vylepšovaní aplikácie 
 
--	overiť v praxi na škole
+Ďalší plán
+
+•	Dopísať kapitoly diplomovej práce – Návrh softvérového diela, Implementácia, Výskum
+
+•	Pokračovať v testovaní a vylepšovaní aplikácie 
 
 
 Videoukážka: https://zelenakova.github.io/diplomovka/ukazka_aplikacie.mp4
+
 Zdrojové kódy: https://github.com/zelenakova/agent-simulation
+
 Aplikácia: https://agent-simulation-mauve.vercel.app/
+
+Prezentácia: https://canva.link/uyi3xg97vopst1c
+
 
 Použité knižnice a technológie
 
