@@ -34,23 +34,29 @@ Hotové
 
 •	Pripraviť štyri ukážkové modely: Ants, Forest Fire, Slime a Game of Life
 
-•	Uskutočniť tri kolá testovania a priebežne upravovať prototyp podľa zistení
+•	Uskutočniť tri iterácie overovania a úprav prostredia
 
 <br>
 
 Najbližšie kroky
 
-•	Vyhodnotiť pozorovania a spätnú väzbu z posledného testovania
+•	Vyhodnotiť pozorovania a spätnú väzbu z posledného overovania
 
-•	Zdokumentovať konkrétne zmeny prostredia, jazyka a editora, ktoré vyplynuli z testovania
+•	Zdokumentovať konkrétne zmeny prostredia, jazyka a editora, ktoré vyplynuli z overovania
 
 <br>
 
 Ďalší plán
 
-•	Dopísať kapitoly diplomovej práce – Návrh softvérového diela, Implementácia, Výskum
+•	Dopísať kapitoly Metodika, Návrh softvéru, Implementácia, Výskum a Záver
 
-•	Pokračovať v testovaní a vylepšovaní aplikácie 
+•	Pokračovať v overovaní a vylepšovaní aplikácie 
+
+•	Dokončiť a opraviť formálny opis syntaxe jazyka v EBNF
+
+•	Formálne opísať sémantiku jazyka
+
+•	Vyhodnotiť výskumné otázky a hypotézy
 
 <br>
 
