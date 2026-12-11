@@ -68,3 +68,60 @@ Použité knižnice a technológie
 - https://vite.dev/ - nástroj na lokálny vývoj a zostavenie aplikácie
 
 Aplikácia je nasadená na platforme Vercel - https://vercel.com/.
+
+
+### Prvé overovanie
+
+**Účastníci:** 9 gymnazistov s minimálnymi skúsenosťami s programovaním.
+
+**Zameranie:**
+
+- Orientácia v prostredí a ovládanie simulácie.
+- Čítanie pripraveného kódu.
+- Zmena parametrov modelov Ants a Forest Fire.
+
+**Zistenia:**
+
+- Niektorí žiaci po načítaní programu očakávali automatické spustenie simulácie.
+- Žiaci uvádzali, že pripravenému kódu rozumejú, ale podobný program by samostatne nenapísali. Išlo o ich vlastné hodnotenie.
+- Žiaci navrhli doplnenie tlačidiel undo, redo a obnovenie pôvodného kódu.
+
+**Následné úpravy:**
+
+- Presunutie tlačidla „Načítať program“ bližšie ku kódu.
+- Doplnenie pomocníka so syntaxou jazyka, vstavanými funkciami a premennými.
+- Pridanie tlačidiel undo, redo a obnovenie pôvodného kódu.
+- Automatické zachovanie odsadenia pri prechode na nový riadok.
+- Úprava zápisu konštrukcie `ask` s cieľom jasnejšie vyjadriť poradie vykonávania operácií. Táto zmena vychádzala z vlastného posúdenia návrhu.
+- Zjednodušenie kódu modelov Forest Fire a Game of Life: namiesto ukladania nasledujúceho stavu si políčka najskôr uložia počet susedov a následne aktualizujú svoj stav. Aj táto zmena vychádzala z vlastného posúdenia kódu.
+
+### Druhé overovanie
+
+**Účastníci:** 5 vysokoškolských študentov. Išlo o doplnkové overovanie mimo cieľovej skupiny stredoškolákov.
+
+**Zameranie:**
+
+- Rozsiahlejšie úpravy pravidiel pripravených modelov.
+- Práca s editorom pri čítaní a úprave dlhšieho kódu.
+- Možnosti jazyka pri rozširovaní modelov.
+
+**Aktivity:**
+
+- Rozšírenie modelu Ants o prieskumníkov, úmrtie mravcov a obnovovanie potravy.
+- Úprava modelu Game of Life na varianty HighLife a Seeds.
+- Účastníci sa v dostupnom čase dostali po variant Seeds. Plánované úlohy Brian’s Brain a tvorba vlastného modelu epidémie sa neuskutočnili.
+
+**Zistenia a podnety:**
+
+- Objavili sa pripomienky k veľkosti a prehľadnosti editora kódu.
+- Vyplynuli podnety na doplnenie čísel riadkov, farebného zvýrazňovania a zobrazenia editora na celú obrazovku.
+- Objavila sa potreba podporiť skrátené priradenia, napríklad `+=` a `-=`.
+- Ako ďalšia podpora pri čítaní modelov bolo navrhnuté doplnenie krátkych vysvetľujúcich komentárov.
+
+**Následné úpravy:**
+
+- Doplnenie skrátených priradení, napríklad `+=` a `-=`.
+- Nahradenie pôvodného textového poľa editorom CodeMirror.
+- Doplnenie čísel riadkov a farebného zvýrazňovania kódu.
+- Zväčšenie editora a pridanie možnosti zobrazenia na celú obrazovku.
+- Doplnenie krátkych vysvetľujúcich komentárov do ukážkových modelov.
